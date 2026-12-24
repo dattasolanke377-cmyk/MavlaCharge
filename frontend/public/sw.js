@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mavlacharge-shell-v1';
+const CACHE_NAME = 'mavlacharge-shell-v2';
 const BASE = new URL(self.registration.scope).pathname;
 const SHELL = [BASE, BASE + 'manifest.webmanifest', BASE + 'mavlacharge-icon.svg'];
 self.addEventListener('install', event => {
