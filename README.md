@@ -27,3 +27,6 @@ uvicorn app.main:app --reload
 Live charger availability, authentication, bookings, payments, maps, notifications, charger-network/OCPP integrations and production security are not implemented. Do not accept real payments or promise live charger availability using this prototype.
 
 Before production: complete security and privacy reviews, verified station data, provider integrations, role-based access, audit logging, monitoring, backups, load testing, legal review and end-to-end QA. Keep secrets out of Git.
+
+## Deployment
+The web frontend is configured for GitHub Pages. Deployment is automated through the GitHub Actions workflow in `.github/workflows/deploy.yml`.
